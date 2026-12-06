@@ -1,0 +1,68 @@
+/* تصميم صفحة الكارت — مشترك بين كل الكروت، أي تعديل هنا بيطبق عليهم كلهم */
+:root {
+  --blue: #4200ff;
+  --ink: #000;
+  --bg: #fff;
+  --placeholder: #e4cf8f;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); }
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Noto Kufi Arabic", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+.wrap { width: min(100%, 520px); container-type: inline-size; }
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 12cqw 0 14cqw;
+}
+.photo {
+  width: 38cqw;
+  height: 38cqw;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--placeholder);
+  display: block;
+}
+.name {
+  margin: 7cqw 6cqw 0;
+  font-size: 9cqw;
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.actions {
+  margin-top: 13cqw;
+  width: 68cqw;
+  display: flex;
+  flex-direction: column;
+  gap: 1.9cqw;
+}
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 14.5cqw;
+  padding: 1.5cqw 4cqw;
+  border-radius: 2cqw;
+  background: var(--blue);
+  color: #fff;
+  text-decoration: none;
+  font-size: 6.2cqw;
+  font-weight: 600;
+  line-height: 1.3;
+  transition: transform .12s ease, filter .12s ease;
+}
+.btn:hover { filter: brightness(1.08); }
+.btn:active { transform: scale(.98); }
+.btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
